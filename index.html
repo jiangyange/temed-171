@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医学生期末复习资料 · 171科彩色重点版</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1f2430; --sub:#6b7280;
+    --line:#e8eaef; --accent:#2f6fed; --accent-soft:#eaf1ff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:40px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px}
+  header{background:linear-gradient(135deg,#2f6fed,#5b8def);color:#fff;padding:34px 16px 28px;text-align:center}
+  header h1{font-size:24px;font-weight:800;letter-spacing:.5px}
+  header p{margin-top:8px;font-size:14px;opacity:.92}
+  .stats{display:flex;justify-content:center;gap:26px;margin-top:18px;font-size:13px}
+  .stats b{font-size:20px;display:block;font-weight:800}
+  .allbtn{display:inline-block;margin-top:20px;background:#fff;color:var(--accent);font-weight:700;font-size:15px;padding:11px 26px;border-radius:24px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+  .note{background:#fff8e6;color:#8a6d1f;font-size:12.5px;padding:10px 14px;border-radius:10px;margin:16px 0 4px;border:1px solid #f5e2a8}
+  .cat{margin-top:26px}
+  .cat-head{display:flex;align-items:center;justify-content:space-between;padding:0 4px 10px}
+  .cat-title{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:800}
+  .dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .cat-count{font-size:12.5px;color:var(--sub);font-weight:500}
+  .pack{font-size:12px;color:var(--accent);text-decoration:none;background:var(--accent-soft);padding:4px 11px;border-radius:14px;font-weight:600;white-space:nowrap}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--ink);transition:.15s}
+  .item:active{transform:scale(.98)}
+  .item:hover{border-color:var(--accent);box-shadow:0 3px 10px rgba(47,111,237,.10)}
+  .item .nm{font-size:14px;font-weight:600}
+  .item .dl{font-size:12px;color:var(--accent);font-weight:700;white-space:nowrap}
+  footer{text-align:center;color:var(--sub);font-size:12px;margin-top:34px;line-height:1.9}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}header h1{font-size:21px}.stats{gap:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>医学生期末复习资料</h1>
+    <p>人卫教材依据 · 彩色重点版 · 核心/常见/了解三色标注 · 一科一档</p>
+    <div class="stats">
+      <div><b>171</b>科目</div>
+      <div><b>10</b>大门类</div>
+      <div><b>彩色</b>重点版</div>
+    </div>
+    <a class="allbtn" href="downloads/all-171-docx.zip" download="医学生期末复习资料171科全.zip">↓ 一键下载全部 171 科（约 6.4MB）</a>
+  </div>
+</header>
+<div class="wrap">
+  <div class="note">提示：微信内点击若无法下载，请点右上角「···」选择「在浏览器中打开」后再下载。文件为 Word 文档（.docx），重点为真实字体颜色标注。</div>
+  <div id="app"></div>
+  <footer>
+    资料依据人卫规划教材公开知识整理，供期末复习参考，具体以教材与任课教师讲授为准。<br>
+    红色＝核心考点 · 橙色＝常见考点 · 绿色＝了解内容。
+  </footer>
+</div>
+<script>
+const CATS = [{"id": 1, "code": "01-基础医学", "name": "基础医学", "color": "#c0392b", "pack": "downloads/cat-01.zip", "items": [["c1_s01.docx", "系统解剖学"], ["c1_s02.docx", "局部解剖学"], ["c1_s03.docx", "组织学与胚胎学"], ["c1_s04.docx", "生理学"], ["c1_s05.docx", "生物化学"], ["c1_s06.docx", "病理学"], ["c1_s07.docx", "病理生理学"], ["c1_s08.docx", "药理学"], ["c1_s09.docx", "医学免疫学"], ["c1_s10.docx", "医学微生物学"], ["c1_s11.docx", "人体寄生虫学"], ["c1_s12.docx", "医学遗传学"], ["c1_s13.docx", "医学细胞生物学"], ["c1_s14.docx", "医学分子生物学"], ["c1_s15.docx", "神经生物学"], ["c1_s16.docx", "医学形态学"], ["c1_s17.docx", "实验动物学"], ["c1_s18.docx", "基础医学导论"]]}, {"id": 2, "code": "02-临床医学", "name": "临床医学", "color": "#2980b9", "pack": "downloads/cat-02.zip", "items": [["c2_s01.docx", "诊断学"], ["c2_s02.docx", "内科学"], ["c2_s03.docx", "外科学"], ["c2_s04.docx", "妇产科学"], ["c2_s05.docx", "儿科学"], ["c2_s06.docx", "急诊医学"], ["c2_s07.docx", "神经病学"], ["c2_s08.docx", "传染病学"], ["c2_s09.docx", "精神病学"], ["c2_s10.docx", "医学影像学"], ["c2_s11.docx", "皮肤性病学"], ["c2_s12.docx", "眼科学"], ["c2_s13.docx", "耳鼻咽喉头颈外科学"], ["c2_s14.docx", "呼吸内科学"], ["c2_s15.docx", "循环内科学"], ["c2_s16.docx", "消化内科学"], ["c2_s17.docx", "肾脏内科学"], ["c2_s18.docx", "血液内科学"], ["c2_s19.docx", "内分泌学"], ["c2_s20.docx", "风湿免疫学"], ["c2_s21.docx", "普通外科学"], ["c2_s22.docx", "神经外科学"], ["c2_s23.docx", "骨科学"], ["c2_s24.docx", "泌尿外科学"], ["c2_s25.docx", "胸外科学"], ["c2_s26.docx", "心脏外科学"], ["c2_s27.docx", "烧伤整形外科学"], ["c2_s28.docx", "麻醉学"], ["c2_s29.docx", "康复医学"], ["c2_s30.docx", "疼痛医学"], ["c2_s31.docx", "老年医学"], ["c2_s32.docx", "全科医学"], ["c2_s33.docx", "临床病理学"], ["c2_s34.docx", "临床检验诊断学"], ["c2_s35.docx", "核医学"], ["c2_s36.docx", "超声医学"], ["c2_s37.docx", "介入放射学"], ["c2_s38.docx", "重症医学"], ["c2_s39.docx", "围手术期医学"], ["c2_s40.docx", "生殖医学"]]}, {"id": 3, "code": "03-护理学", "name": "护理学", "color": "#8e44ad", "pack": "downloads/cat-03.zip", "items": [["c3_s01.docx", "基础护理学"], ["c3_s02.docx", "内科护理学"], ["c3_s03.docx", "外科护理学"], ["c3_s04.docx", "妇产科护理学"], ["c3_s05.docx", "儿科护理学"], ["c3_s06.docx", "急危重症护理学"], ["c3_s07.docx", "社区护理学"], ["c3_s08.docx", "老年护理学"], ["c3_s09.docx", "精神科护理学"], ["c3_s10.docx", "护理管理学"], ["c3_s11.docx", "护理伦理学"], ["c3_s12.docx", "健康评估"], ["c3_s13.docx", "护理心理学"], ["c3_s14.docx", "护理教育学"]]}, {"id": 4, "code": "04-口腔医学", "name": "口腔医学", "color": "#16a085", "pack": "downloads/cat-04.zip", "items": [["c4_s01.docx", "口腔解剖生理学"], ["c4_s02.docx", "口腔组织病理学"], ["c4_s03.docx", "牙体牙髓病学"], ["c4_s04.docx", "牙周病学"], ["c4_s05.docx", "口腔黏膜病学"], ["c4_s06.docx", "口腔颌面外科学"], ["c4_s07.docx", "口腔修复学"], ["c4_s08.docx", "口腔正畸学"], ["c4_s09.docx", "儿童口腔医学"], ["c4_s10.docx", "口腔预防医学"], ["c4_s11.docx", "口腔材料学"], ["c4_s12.docx", "口腔生物学"], ["c4_s13.docx", "口腔影像诊断学"], ["c4_s14.docx", "口腔设备学"], ["c4_s15.docx", "口腔种植学"], ["c4_s16.docx", "牙合学"], ["c4_s17.docx", "口腔修复工艺学"]]}, {"id": 5, "code": "05-预防医学与公共卫生", "name": "预防医学与公共卫生", "color": "#d68910", "pack": "downloads/cat-05.zip", "items": [["c5_s01.docx", "预防医学"], ["c5_s02.docx", "医学统计学"], ["c5_s03.docx", "流行病学"], ["c5_s04.docx", "卫生学"], ["c5_s05.docx", "环境卫生学"], ["c5_s06.docx", "职业卫生与职业医学"], ["c5_s07.docx", "营养与食品卫生学"], ["c5_s08.docx", "儿童少年卫生学"], ["c5_s09.docx", "卫生毒理学"], ["c5_s10.docx", "卫生经济学"], ["c5_s11.docx", "卫生事业管理学"], ["c5_s12.docx", "社会医学"], ["c5_s13.docx", "健康教育学"], ["c5_s14.docx", "医疗保险学"], ["c5_s15.docx", "公共卫生导论"], ["c5_s16.docx", "全球卫生"]]}, {"id": 6, "code": "06-药学", "name": "药学", "color": "#2c3e50", "pack": "downloads/cat-06.zip", "items": [["c6_s01.docx", "药物化学"], ["c6_s02.docx", "药剂学"], ["c6_s03.docx", "药物分析"], ["c6_s04.docx", "天然药物化学"], ["c6_s05.docx", "生药学"], ["c6_s06.docx", "药事管理与法规"], ["c6_s07.docx", "临床药学"], ["c6_s08.docx", "生物药剂学与药物动力学"], ["c6_s09.docx", "药物分子设计"], ["c6_s10.docx", "药学综合知识与技能"], ["c6_s11.docx", "药品调剂技术"], ["c6_s12.docx", "药理学"]]}, {"id": 7, "code": "07-法医学", "name": "法医学", "color": "#7f8c8d", "pack": "downloads/cat-07.zip", "items": [["c7_s01.docx", "法医学导论"], ["c7_s02.docx", "法医病理学"], ["c7_s03.docx", "法医临床学"], ["c7_s04.docx", "法医物证学"], ["c7_s05.docx", "法医毒理学"], ["c7_s06.docx", "法医毒物分析"], ["c7_s07.docx", "法医精神病学"], ["c7_s08.docx", "法医人类学"], ["c7_s09.docx", "法医现场学"], ["c7_s10.docx", "司法鉴定学"]]}, {"id": 8, "code": "08-中医学", "name": "中医学", "color": "#27ae60", "pack": "downloads/cat-08.zip", "items": [["c8_s01.docx", "中医学"], ["c8_s02.docx", "中医基础理论"], ["c8_s03.docx", "中医诊断学"], ["c8_s04.docx", "中药学"], ["c8_s05.docx", "方剂学"], ["c8_s06.docx", "中医内科学"], ["c8_s07.docx", "中医外科学"], ["c8_s08.docx", "中医妇科学"], ["c8_s09.docx", "中医儿科学"], ["c8_s10.docx", "针灸学"], ["c8_s11.docx", "推拿学"], ["c8_s12.docx", "中医骨伤科学"], ["c8_s13.docx", "内经选读"], ["c8_s14.docx", "伤寒论"], ["c8_s15.docx", "金匮要略"], ["c8_s16.docx", "温病学"]]}, {"id": 9, "code": "09-医学技术", "name": "医学技术", "color": "#e67e22", "pack": "downloads/cat-09.zip", "items": [["c9_s01.docx", "医学检验技术"], ["c9_s02.docx", "临床生物化学检验"], ["c9_s03.docx", "临床微生物学检验"], ["c9_s04.docx", "临床免疫学检验"], ["c9_s05.docx", "临床血液学检验"], ["c9_s06.docx", "临床基础检验学"], ["c9_s07.docx", "医学影像技术"], ["c9_s08.docx", "放射治疗技术"], ["c9_s09.docx", "康复治疗学"], ["c9_s10.docx", "物理治疗学"], ["c9_s11.docx", "作业治疗学"], ["c9_s12.docx", "言语治疗学"], ["c9_s13.docx", "眼视光学"], ["c9_s14.docx", "口腔医学技术"], ["c9_s15.docx", "医学实验技术"]]}, {"id": 10, "code": "10-特种医学与管理人文", "name": "特种医学与管理人文", "color": "#9b59b6", "pack": "downloads/cat-10.zip", "items": [["c10_s01.docx", "医学心理学"], ["c10_s02.docx", "医学伦理学"], ["c10_s03.docx", "航空航天医学"], ["c10_s04.docx", "航海医学"], ["c10_s05.docx", "放射医学"], ["c10_s06.docx", "军事医学"], ["c10_s07.docx", "医院管理学"], ["c10_s08.docx", "卫生信息学"], ["c10_s09.docx", "医学信息检索"], ["c10_s10.docx", "医患沟通学"], ["c10_s11.docx", "医学论文写作"], ["c10_s12.docx", "医学社会学"], ["c10_s13.docx", "医学哲学"]]}];
+const app=document.getElementById('app');
+CATS.forEach(c=>{
+  const sec=document.createElement('section'); sec.className='cat';
+  const items=c.items.map(([asc,zh])=>`<a class="item" href="files/${c.code}/${asc}" download="${zh}复习资料.docx"><span class="nm">${zh}</span><span class="dl">下载 ↓</span></a>`).join('');
+  sec.innerHTML=`<div class="cat-head">
+      <div class="cat-title"><span class="dot" style="background:${c.color}"></span>${c.name}<span class="cat-count">${c.items.length}科</span></div>
+      <a class="pack" href="${c.pack}" download="${c.name}复习资料.zip">打包下载 ↓</a>
+    </div><div class="grid">${items}</div>`;
+  app.appendChild(sec);
+});
+</script>
+</body>
+</html>
